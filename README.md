@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Noe Sanchez!
 
-🎓 Senior Software Engineer at the University of Texas at Arlington, graduating in December 2025.<br/>  
+🎓 Graduated from the University of Texas at Arlington, B.S Computer Science <br/>  
 
 💻 Currently diving deep into:<br/>   
 - 🔧 Compilers<br/>   
